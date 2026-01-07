@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Administração - Fundação Juracy Marden</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Área Administrativa</h1>
+
+<div id="login">
+<input id="admMat" placeholder="Matrícula">
+<input id="admSenha" type="password" placeholder="Senha">
+<button onclick="login()">Entrar</button>
+</div>
+
+<div id="painel" style="display:none">
+<h2>Registros de Ponto</h2>
+<table>
+<thead>
+<tr>
+<th>Nome</th><th>Matrícula</th><th>Cargo</th>
+<th>Data</th><th>Hora</th><th>Tipo</th><th>Obs</th>
+</tr>
+</thead>
+<tbody id="tabela"></tbody>
+</table>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

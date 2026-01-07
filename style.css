@@ -1,0 +1,12 @@
+body{font-family:Arial;background:#f4f6f8;margin:0}
+header{background:#0b3c5d;color:white;padding:20px;text-align:center;position:relative}
+.brasao{height:100px}
+.flag{height:60px;position:absolute;top:20px}
+.left{left:20px}
+.right{right:20px}
+.ponto{background:white;margin:30px;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+select,textarea,button{width:100%;margin:6px 0;padding:10px;font-size:14px}
+button{background:#0b3c5d;color:white;border:none;border-radius:5px}
+.admin{display:block;text-align:center;margin:20px;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin-top:20px}
+th,td{border:1px solid #ccc;padding:8px;text-align:center}

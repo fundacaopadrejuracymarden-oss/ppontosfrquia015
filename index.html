@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Fundação Juracy Marden - Registro de Ponto</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<img src="brasao.svg" class="brasao">
+<img src="bahia.svg" class="flag left">
+<img src="itambe.svg" class="flag right">
+<h1>Fundação Juracy Marden</h1>
+<h2>Presidente: Sizínio Antônio de Carvalho Filho</h2>
+<p id="datetime"></p>
+</header>
+
+<section class="ponto">
+<h3>Registro de Ponto</h3>
+<select id="funcionario">
+<option value="">Selecione o funcionário</option>
+<option value="Sizínio Antônio de Carvalho Neto|0001|Auxiliar de Administração">Sizínio Antônio de Carvalho Neto – Auxiliar de Administração</option>
+
+<option value="Serviços Museológicos 1|0002|Serviços Museológicos">Serviços Museológicos 1</option>
+<option value="Serviços Museológicos 2|0003|Serviços Museológicos">Serviços Museológicos 2</option>
+
+<option value="Serviços Gerais 1|0004|Serviços Gerais">Serviços Gerais 1</option>
+<option value="Serviços Gerais 2|0005|Serviços Gerais">Serviços Gerais 2</option>
+<option value="Serviços Gerais 3|0006|Serviços Gerais">Serviços Gerais 3</option>
+<option value="Serviços Gerais 4|0007|Serviços Gerais">Serviços Gerais 4</option>
+<option value="Serviços Gerais 5|0008|Serviços Gerais">Serviços Gerais 5</option>
+</select>
+
+<textarea id="obs" placeholder="Observações"></textarea>
+<button onclick="registrar('Entrada')">Registrar Entrada</button>
+<button onclick="registrar('Saída')">Registrar Saída</button>
+<p id="msg"></p>
+</section>
+
+<a href="admin.html" class="admin">Área Administrativa</a>
+
+<script src="script.js"></script>
+</body>
+</html>
